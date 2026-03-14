@@ -50,6 +50,4 @@ PowerBI-Dashboards
 
 ## Author
 
-Parth Shinge
-B.Tech Computer Science and Engineering (Data Science)
-Vishwakarma Institute of Technology, Pune
+Parth Shinge, B.Tech Computer Science and Engineering (Data Science) from Vishwakarma Institute of Technology, Pune
